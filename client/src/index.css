@@ -1,0 +1,147 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+
+/* Tailwind base */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html, body, #root {
+  height: 100%;
+}
+
+/* Light theme base */
+:root {
+  color: #0f172a; /* slate-900 */
+  background: #f8fafc; /* slate-50 */
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  font-family: 'Inter', ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, 'Apple Color Emoji', 'Segoe UI Emoji';
+}
+
+/* Enhanced spacing and padding for better visual hierarchy */
+.text-sm.border.rounded-xl.p-3.bg-white.border-slate-200.shadow-sm {
+  margin: 13px 5px;
+  padding: 5px 5px;
+}
+
+/* Activity sidebar cards */
+.text-sm.border.rounded-xl.p-3.bg-white.border-slate-200.shadow-sm {
+  margin: 8px 0;
+  padding: 12px 16px;
+}
+
+/* Task cards */
+.border.border-slate-200.rounded-2xl.p-5.bg-white.shadow-sm {
+  margin: 8px 0;
+  padding: 16px 20px;
+}
+
+/* Column containers */
+.bg-gradient-to-b.from-white.to-slate-50.rounded-2xl.border.border-slate-200.min-h-\[70vh\].p-6.shadow-sm {
+  margin: 0 4px;
+  padding: 24px 20px;
+}
+
+/* Buttons */
+button {
+  margin: 2px 4px;
+  padding: 8px 16px;
+}
+
+/* Select dropdowns */
+select {
+  margin: 2px 4px;
+  padding: 6px 12px;
+}
+
+/* Main content spacing */
+.flex-1.p-8 {
+  padding: 32px 24px;
+}
+
+/* Sidebar spacing */
+.w-80.border-r.bg-gradient-to-b.from-slate-50.to-white.p-5.space-y-4 {
+  padding: 20px 24px;
+}
+
+/* Grid gaps */
+.grid.grid-cols-3.gap-8 {
+  gap: 32px;
+}
+
+/* Space between elements */
+.space-y-5 > * + * {
+  margin-top: 20px;
+}
+
+.space-y-4 > * + * {
+  margin-top: 16px;
+}
+
+/* Button groups */
+.flex.gap-4 {
+  gap: 16px;
+}
+
+.flex.gap-3 {
+  gap: 12px;
+}
+
+.flex.gap-2 {
+  gap: 8px;
+}
+
+/* Activity description spacing */
+.text-\[12px\].mt-3.text-slate-600.bg-slate-50\/60.border.border-slate-200.rounded-md.p-2 {
+  margin-top: 10px;
+  max-width: 20rem;
+}
+
+/* Button container spacing */
+.flex.gap-1.mt-5.justify-end {
+  margin-top: 10px;
+}
+
+/* Button styling */
+button {
+  margin: 2px 4px;
+  padding: 5px 12px;
+}
+
+/* Column container padding */
+.bg-gradient-to-b.from-white.to-slate-50.rounded-2xl.border.border-slate-200.min-h-\[70vh\].p-6.shadow-sm {
+  padding: 12px;
+}
+
+/* Column headers with gradient backgrounds */
+.font-semibold.mb-5.text-slate-800.flex.items-center.gap-2.tracking-wide {
+  padding: 8px;
+}
+
+/* Todo column header */
+.todo-header {
+  background: linear-gradient(45deg, #f59e0b, transparent);
+}
+
+/* In Progress column header */
+.in-progress-header {
+  background: linear-gradient(45deg, #3b82f6, transparent);
+}
+
+/* Done column header */
+.done-header {
+  background: linear-gradient(45deg, #10b981, transparent);
+}
+
+/* Toolbar margin override */
+.flex.items-center.justify-between.mb-8 {
+  margin-bottom: 10px;
+}
+
+/* Activity sidebar minimum width */
+aside.w-80.border-r.bg-gradient-to-b.from-slate-50.to-white.p-5.space-y-4.transition-all {
+  min-width: 22rem;
+}
