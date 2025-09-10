@@ -2,6 +2,8 @@
 
 A full-stack real-time task management board similar to Trello, built with React, Node.js, Express, MongoDB, and Socket.io.
 
+> **⚠️ Important Note**: This repository includes `node_modules` folders for convenience, which is not a standard practice. Normally, `node_modules` should be excluded from version control and generated via `npm install`. However, I've included them here to make the project as easy as possible to set up and run immediately without any dependency installation issues for you only to test.
+
 ## Features
 
 - **Real-time Collaboration**: Live updates across all connected clients using WebSocket communication
